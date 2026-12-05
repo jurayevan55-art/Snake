@@ -1,0 +1,11 @@
+Snake Arena
+(c) 2026 Sally. Barcha huquqlar himoyalangan. All rights reserved.
+Muallif / Author: Sally
+
+Ushbu o'yinning kodi, grafikasi, ovozlari va dizayni mualliflik huquqi bilan himoyalangan.
+Muallifning yozma ruxsatisiz nusxalash, o'zgartirish, tarqatish, qayta joylash yoki
+o'z nomingizdan chiqarish taqiqlanadi.
+
+The code, graphics, sounds and design of this game are protected by copyright.
+Copying, modifying, redistributing, re-hosting or publishing it under another name
+without the author's written permission is prohibited.
